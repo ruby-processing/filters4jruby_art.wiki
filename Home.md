@@ -12,4 +12,6 @@ Replace all:
 
 There is more to it than this but these tips should cover most basic filters.
 
-Now go dig for some shaders and help us extend the library of filters available for Processing!
+Now go dig for some [shaders][shaders] and help us extend the library of filters available for Processing!
+
+[shaders]:
